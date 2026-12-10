@@ -6,6 +6,7 @@
 
 [![Demo](https://img.shields.io/badge/Demo-let--s--study--now--web.vercel.app-4CAF50?style=flat-square&logo=vercel&logoColor=white)](https://let-s-study-now-web.vercel.app)
 
+<sub>※ 발표 기간 뒤 백엔드(Render) 서버를 내려 지금은 화면만 열리고 로그인·스터디룸은 동작하지 않습니다. 아래 시연 화면을 참고해 주세요.</sub><br/>
 <sub>영남대학교 컴퓨터공학과 「소프트웨어공학」 팀 프로젝트 · 2025년 2학기</sub>
 
 </div>
@@ -38,11 +39,24 @@
 | 데이터 · 인프라 | Azure Database for MySQL · AWS S3 · Docker |
 | 협업 | GitHub Actions(PR 자동 라벨·리뷰어 지정·댓글), PR·이슈 템플릿 |
 
-## 화면 (UI 프로토타입)
+## 화면 (배포 사이트 시연, 2025.12)
+
+**두 사용자가 같은 스터디룸에서 질문 → 답변 → 채택** — 왼쪽이 질문한 사람, 오른쪽이 답변한 사람. 채택이 양쪽에 바로 반영됩니다.
+
+<img src="./demo_qna.jpg" width="860"/>
+
+**그룹 초대 링크** — 멤버 목록에서 초대 링크를 복사해(왼쪽) 다른 사용자에게 보내면, 로그인 뒤 그룹에 바로 가입됩니다(오른쪽).
+
+<img src="./demo_invite.jpg" width="860"/>
+
+<details>
+<summary>기획 단계 UI 프로토타입</summary>
 
 | 메인 | 그룹 스터디룸 |
 |:---:|:---:|
 | <img src="./ui_main.png" width="420"/> | <img src="./ui_studyroom.png" width="420"/> |
+
+</details>
 
 ## 레포지토리
 
